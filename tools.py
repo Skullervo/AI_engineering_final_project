@@ -1,7 +1,7 @@
 # =====================================================================
 # tools.py - the agents' tool
 #
-#   search_api_docs  [W3]  The API Researcher and the Reviewer look up ESAPI
+#   search_api_docs The API Researcher and the Reviewer look up ESAPI
 #                          classes in Varian's official online API reference.
 #
 # The documentation is fetched from Varians site when it is needed. It is
@@ -151,7 +151,7 @@ def _class_doc(name: str, namespace: str) -> str:
 
 
 # ---------------------------------------------------------------------
-# [W3] The tool.
+# The tool.
 # ---------------------------------------------------------------------
 def search_api_docs(query: str, tool_context: ToolContext) -> dict:
     """Look up classes in Varian's official Eclipse Scripting API reference.
@@ -168,7 +168,7 @@ def search_api_docs(query: str, tool_context: ToolContext) -> dict:
         query: Exact class names, or a keyword to find class names.
     """
     # Remember that the Reviewer has searched during this round.
-    # VerdictGate (agents.py) accepts an approval only after a search. [W5]
+    # VerdictGate (agents.py) accepts an approval only after a search.
     if tool_context.agent_name == "reviewer":
         tool_context.state["reviewer_searched"] = True
 
